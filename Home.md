@@ -1,3 +1,14 @@
-Welcome to the so_stupid_search wiki!
+# The story of SSS
 
-sf "hello world" .
+One day many years ago, I suddenly lost my job, which made my whole person's mental state very bad.
+What's worse is that the resumes are hung on various recruitment websites, but one month has passed without an interview call, and two months have passed, the same result is still the same. After the Spring Festival, I returned to Shanghai from my hometown in the countryside to continue the bumpy road to find a job by myself. , I was suffering every day at that time...
+
+One day I went to a company for an interview. After experiencing a dramatic molesting, I walked out of the building, full of fatigue, walking forward aimlessly, not even eating at noon. I walked for a long time, Unknowingly, I walked to the Century Park in Pudong New District and found a bench to sit down. It was already around 4 in the afternoon. There were already some wealthy people walking by with a dog. The scene at that time made me lament that I was still alive. Not as good as the dogs held by the rich...
+
+Not far from me, there were two people communicating very anxiously. The young man was already sweating profusely. After a brief communication, I realized that they were looking for an important configuration file in the computer, but because the time was too long. , They have forgotten where the file is placed, they have not found it after looking for it on the computer for a long time, and their client is still waiting for them to deliver the file remotely. After learning that it is a text file, I said let Let me try how, I turned on my computer, quickly created a go project, implemented a simple search tool using the filesystem walk function of the standard library, and then compiled it successfully, and sent it to their computer on WeChat, according to the information they provided. , I opened three CMD windows, and started searching on Disks D, E, and F. Finally, I found the file in a deep directory on Disk E. I still remember the scene at that time deeply. The two of them brought They looked at me with gratitude and admiration. But they didn’t know that I was just an unemployed loser...
+
+The two brothers invited me to drink a bottle of Nongfu Spring, and then I took the subway back to the rental house. At night, I saw many people admiring Rust on Zhihu, so I re-implemented it with Rust...
+
+So stupid search tool is actually ridiculing myself, ridiculing my failed life...
+
+**Kind people, I hope SSS can make your life easier...**
